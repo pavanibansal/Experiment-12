@@ -1,0 +1,32 @@
+1. Write a program to define some constant variable in preprocessor.
+#include <stdio.h>
+
+#define PI 3.14159
+#define MAX 100
+#define RATE 5.5
+
+int main() {
+    printf("Value of PI = %.5f\n", PI);
+    printf("Value of MAX = %d\n", MAX);
+    printf("Value of RATE = %.1f\n", RATE);
+
+    return 0;
+}
+
+
+
+2. Write a program to define a function in directives.
+#include <stdio.h>
+
+#define SQUARE(x) ((x) * (x))   // Function-like macro
+#define ADD(a, b) ((a) + (b))
+
+int main() {
+    int n = 5;
+    int a = 10, b = 20;
+
+    printf("Square of %d = %d\n", n, SQUARE(n));
+    printf("Addition of %d and %d = %d\n", a, b, ADD(a, b));
+
+    return 0;
+}
